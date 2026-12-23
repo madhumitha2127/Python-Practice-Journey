@@ -1,0 +1,6 @@
+arr1=list(map(int,input("Enter the elements with spaces ").split()))
+arr2=list(map(int,input("Enter the elements with spaces ").split()))
+set1=set(arr1)
+set2=set(arr2)
+result=set1.intersection(set2)
+print("Common Elements:", *result)
