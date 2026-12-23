@@ -1,0 +1,8 @@
+text=input("Enter the word:")
+longest=" "
+for i in range(len(text)):
+    for j in range(i+1,len(text)+1):
+        sub=text[i:j]
+        if sub==sub[::-1] and len(sub)>len(longest):
+            longest=sub
+print("Longest Palindrome is",longest)
